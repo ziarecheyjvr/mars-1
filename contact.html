@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Mechanics & MOT Booking | MATTS AUTO REPAIR SERVICES | Bishops Stortford</title>
+    <meta name="description" content="Contact our car mechanics for MOT bookings & inquiries. Fill out our form, and we'll respond promptly to assist you!">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="public/images/MARS+LOGO-174w.webp" alt="MARS Logo" style="max-height: 50px;">
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">HOME</a>
+                <a href="about.html">ABOUT US</a>
+                <a href="services.html">SERVICES</a>
+                <a href="location.html">LOCATION</a>
+                <a href="contact.html" class="active">CONTACT US</a>
+            </nav>
+            <div class="nav-ctas">
+                <a href="contact.html" class="btn btn-primary">SCHEDULE A REPAIR</a>
+                <a href="tel:01279653494" class="btn btn-outline">
+                    <i class="ph-fill ph-phone"></i>
+                    CALL US — 01279 653494
+                </a>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-btn" aria-label="Toggle Navigation">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header" style="padding-top: 150px; padding-bottom: 50px; background: linear-gradient(135deg, var(--color-red) 0%, #900000 100%); text-align: center;">
+        <div class="container">
+            <h1 style="font-size: 4rem; text-transform: uppercase;">Quick Estimate</h1>
+        </div>
+    </section>
+
+    <!-- Quick Estimate Form Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Too busy to come in? Want to book your MOT?</h2>
+                <p>Fill in the form and we'll come right back to you.</p>
+            </div>
+
+            <div class="contact-form-wrapper" style="max-width: 800px; margin: 0 auto; background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); padding: 3rem; border-radius: var(--radius-md);">
+                <form class="custom-form">
+                    <div class="form-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required placeholder="Your full name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="Your email address">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="Your phone number">
+                        </div>
+                        <div class="form-group">
+                            <label for="vehicle_reg">Vehicle Reg</label>
+                            <input type="text" id="vehicle_reg" name="vehicle_reg" required placeholder="e.g. AB12 CDE">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group" style="margin-top: 1.5rem;">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Please describe the issue or service required"></textarea>
+                    </div>
+
+                    <div class="form-group" style="margin-top: 1.5rem;">
+                        <label for="upload">Image / Upload</label>
+                        <div class="file-upload-wrapper" style="border: 2px dashed rgba(255,255,255,0.2); padding: 2rem; text-align: center; border-radius: var(--radius-sm); transition: border-color var(--transition-fast); background: rgba(0,0,0,0.2);">
+                            <input type="file" id="upload" name="upload" class="file-input" style="display: none;">
+                            <label for="upload" style="cursor: pointer; display: flex; flex-direction: column; align-items: center; color: rgba(255,255,255,0.7);">
+                                <i class="ph-fill ph-upload-simple" style="font-size: 2.5rem; margin-bottom: 0.5rem; color: var(--color-red);"></i>
+                                <span style="font-family: var(--font-heading); font-size: 1.1rem; text-transform: uppercase;">Click to select files</span>
+                                <span style="font-size: 0.85rem; margin-top: 0.5rem;">JPG, PNG, PDF (Max 5MB)</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large mt-4" style="width: 100%;">SUBMIT REQUEST</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <img src="public/images/MARS+LOGO-174w.webp" alt="MARS Logo" style="max-height: 60px;">
+                <p style="margin-top: 1rem; color: #a0a0a0;">Matts Auto Repair Services provides reliable car mechanics in Bishops Stortford.</p>
+                <div class="social-links">
+                    <a href="https://facebook.com/MattsAutoRepairServices" target="_blank" aria-label="Facebook"><i class="ph-fill ph-facebook-logo"></i></a>
+                    <a href="https://instagram.com/mars_mattsautorepairservices" target="_blank" aria-label="Instagram"><i class="ph-fill ph-instagram-logo"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <ul class="footer-contact">
+                    <li>
+                        <i class="ph-fill ph-map-pin"></i>
+                        Bryan Road, Bishops Stortford, CM23 2HR
+                    </li>
+                    <li>
+                        <i class="ph-fill ph-phone"></i>
+                        <a href="tel:01279653494">01279 653494</a>
+                    </li>
+                    <li>
+                        <i class="ph-fill ph-envelope"></i>
+                        <a href="mailto:info@mattsautorepairservices.co.uk">info@mattsautorepairservices.co.uk</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Opening Hours</h3>
+                <ul class="footer-hours">
+                    <li><span>Mon – Fri:</span> <span>8:00 am – 5:30 pm</span></li>
+                    <li><span>Sat – Sun:</span> <span>Closed</span></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="location.html">Location</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Matts Auto Repair Services. All Rights Reserved.</p>
+                <p>Powered by <a href="#" style="color: var(--color-red);">Worldie.ai</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

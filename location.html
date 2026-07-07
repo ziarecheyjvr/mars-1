@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Mechanics | MATTS AUTO REPAIR SERVICES | Bishops Stortford</title>
+    <meta name="description" content="Get reliable auto repair services for your vehicle. Contact us today for expert car maintenance!">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="public/images/MARS+LOGO-174w.webp" alt="MARS Logo" style="max-height: 50px;">
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">HOME</a>
+                <a href="about.html">ABOUT US</a>
+                <a href="services.html">SERVICES</a>
+                <a href="location.html" class="active">LOCATION</a>
+                <a href="contact.html">CONTACT US</a>
+            </nav>
+            <div class="nav-ctas">
+                <a href="contact.html" class="btn btn-primary">SCHEDULE A REPAIR</a>
+                <a href="tel:01279653494" class="btn btn-outline">
+                    <i class="ph-fill ph-phone"></i>
+                    CALL US — 01279 653494
+                </a>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-btn" aria-label="Toggle Navigation">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header" style="padding-top: 150px; padding-bottom: 50px; background: linear-gradient(135deg, var(--color-red) 0%, #900000 100%); text-align: center;">
+        <div class="container">
+            <h1 style="font-size: 4rem; text-transform: uppercase;">Location & Hours</h1>
+        </div>
+    </section>
+
+    <!-- Location & Contact Section -->
+    <section class="section">
+        <div class="container">
+            <div class="location-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4rem;">
+                
+                <!-- Contact Info & Hours -->
+                <div class="contact-info">
+                    <h2 class="text-red" style="font-size: 2rem; margin-bottom: 1.5rem;">Visit Us</h2>
+                    
+                    <div style="margin-bottom: 2.5rem;">
+                        <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;"><i class="ph-fill ph-map-pin text-red"></i> Address</h3>
+                        <p style="color: #d0d0d0; line-height: 1.6;">Matts Auto Repair Services<br>Bryan Road, Bishop's Stortford<br>United Kingdom, CM23 2HR</p>
+                    </div>
+
+                    <div style="margin-bottom: 2.5rem;">
+                        <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;"><i class="ph-fill ph-envelope text-red"></i> Email</h3>
+                        <p style="color: #d0d0d0;"><a href="mailto:info@mattsautorepairservices.co.uk" style="color: #d0d0d0;">info@mattsautorepairservices.co.uk</a></p>
+                    </div>
+
+                    <div style="margin-bottom: 2.5rem;">
+                        <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;"><i class="ph-fill ph-phone text-red"></i> Phone</h3>
+                        <p style="color: #d0d0d0;"><a href="tel:01279653494" style="color: #d0d0d0;">01279 653494</a></p>
+                    </div>
+
+                    <div style="margin-bottom: 2.5rem;">
+                        <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;"><i class="ph-fill ph-clock text-red"></i> Opening Hours</h3>
+                        <ul style="color: #d0d0d0; line-height: 1.6;">
+                            <li><strong>Mon – Fri:</strong> 8:00 am – 5:30 pm</li>
+                            <li><strong>Sat – Sun:</strong> Closed</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); padding: 2.5rem; border-radius: var(--radius-md);">
+                    <h2 class="text-red" style="font-size: 2rem; margin-bottom: 1.5rem;">Send a Message</h2>
+                    <form class="custom-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required placeholder="Your full name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="Your email address">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="Your phone number">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="How can we help?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">SEND MESSAGE</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Placeholder -->
+    <section class="section bg-darker" style="padding-top: 0;">
+        <div class="container">
+            <div class="map-container" style="width: 100%; height: 400px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center;">
+                <p style="font-family: var(--font-heading); font-size: 1.5rem; color: rgba(255,255,255,0.5); text-transform: uppercase; letter-spacing: 2px;">[ Google Map Embed: CM23 2HR ]</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <img src="public/images/MARS+LOGO-174w.webp" alt="MARS Logo" style="max-height: 60px;">
+                <p style="margin-top: 1rem; color: #a0a0a0;">Matts Auto Repair Services provides reliable car mechanics in Bishops Stortford.</p>
+                <div class="social-links">
+                    <a href="https://facebook.com/MattsAutoRepairServices" target="_blank" aria-label="Facebook"><i class="ph-fill ph-facebook-logo"></i></a>
+                    <a href="https://instagram.com/mars_mattsautorepairservices" target="_blank" aria-label="Instagram"><i class="ph-fill ph-instagram-logo"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <ul class="footer-contact">
+                    <li>
+                        <i class="ph-fill ph-map-pin"></i>
+                        Bryan Road, Bishops Stortford, CM23 2HR
+                    </li>
+                    <li>
+                        <i class="ph-fill ph-phone"></i>
+                        <a href="tel:01279653494">01279 653494</a>
+                    </li>
+                    <li>
+                        <i class="ph-fill ph-envelope"></i>
+                        <a href="mailto:info@mattsautorepairservices.co.uk">info@mattsautorepairservices.co.uk</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Opening Hours</h3>
+                <ul class="footer-hours">
+                    <li><span>Mon – Fri:</span> <span>8:00 am – 5:30 pm</span></li>
+                    <li><span>Sat – Sun:</span> <span>Closed</span></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="location.html">Location</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Matts Auto Repair Services. All Rights Reserved.</p>
+                <p>Powered by <a href="#" style="color: var(--color-red);">Worldie.ai</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
